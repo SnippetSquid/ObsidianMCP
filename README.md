@@ -1,0 +1,2 @@
+# ObsidianMCP
+ObsidianMCP Server
